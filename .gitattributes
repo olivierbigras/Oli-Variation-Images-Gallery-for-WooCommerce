@@ -1,1 +1,5 @@
 /.wordpress-org export-ignore
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.md export-ignore
+*.markdown export-ignore
